@@ -1,4 +1,6 @@
 data/tenants/*.sqlite
+data/tenants/*.sqlite-wal
+data/tenants/*.sqlite-shm
 data/tenants/*/paystubs/*.pdf
 *.tar.gz
 *.log
